@@ -23,6 +23,6 @@
         "@sentry/browser": "^11.27.0",
         "bootstrap": "^5.3.9",
         "particles.js": "^2.0.0",
-        "vue": "^3.4.5"
+        "vue": "^3.5.48"
     }
 }
