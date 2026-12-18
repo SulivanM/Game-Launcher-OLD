@@ -8,7 +8,7 @@
         "production": "mix --production"
     },
     "devDependencies": {
-        "@babel/preset-env": "^7.23.7",
+        "@babel/preset-env": "^8.1.5",
         "axios": "^1.22.0",
         "laravel-mix": "^6.0.11",
         "lodash": "^4.18.1",
